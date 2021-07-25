@@ -49,3 +49,5 @@ app.*.map.json
 =======
 
 >>>>>>> youtube
+config.bat
+node_modules
